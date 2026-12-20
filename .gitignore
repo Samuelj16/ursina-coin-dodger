@@ -1,0 +1,12 @@
+# Python virtual environment
+.venv/
+
+# Temporary Python bytecode cache
+__pycache__/
+*.py[cod]
+
+# Local game save data
+highscore.txt
+
+# macOS folder metadata
+.DS_Store
