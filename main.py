@@ -1,8 +1,12 @@
 import random
 from ursina import *
+from macos_fix import install_macos_shaders, fix_macos_window
+
+install_macos_shaders()
 
 # Create the game window and 3D engine
-app = Ursina()
+app = Ursina(borderless=False, fullscreen=False)
+fix_macos_window()
 
 # Ground plane (our road): wide on X, long on Z
 ground = Entity(
@@ -107,7 +111,7 @@ shield_duration = 5.0
 shield_timer = 0.0
 
 # On-screen UI text (top-left HUD and centered Game Over banner)
-hud_text = Text(text='', position=(-0.85, 0.45), scale=1.5)
+hud_text = Text(text='', position=(-0.76, 0.45), scale=1.5)
 status_text = Text(text='', origin=(0, 0), scale=2, color=color.yellow)
 
 
